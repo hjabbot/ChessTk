@@ -140,5 +140,5 @@ class Board(tk.Frame):
         self.start_y = event.y
 
     def on_release(self, event):
-        self.selected_piece.coords = Coordinates(self._square_from_event(self, event))
+        self.selected_piece.coords = Coordinates(self._square_from_event(event))
         self.draw_pieces()

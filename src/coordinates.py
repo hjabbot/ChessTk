@@ -12,8 +12,8 @@ class Coordinates:
         """
         # String coordinates
         self.coords = coords
-        self.file = coords[0]
-        self.rank = coords[1]
+        self.file = str(coords)[0]
+        self.rank = str(coords)[1]
 
         # Numeric coordinates
         self.row = ord(self.rank) - ord('1')
