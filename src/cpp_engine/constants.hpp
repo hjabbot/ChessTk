@@ -50,6 +50,15 @@ constexpr int NUM_PIECE_TYPES = 6;
 // a1 = 0, b1 = 1, ... h8 = 63
 // ==========================================
 
+constexpr Square A1 = 1;
+constexpr Square B1 = 2;
+constexpr Square C1 = 3;
+constexpr Square D1 = 4;
+constexpr Square E1 = 5;
+constexpr Square F1 = 6;
+constexpr Square G1 = 7;
+constexpr Square H1 = 8;
+
 constexpr Square A2 = 8;
 constexpr Square B2 = 9;
 constexpr Square C2 = 10;
